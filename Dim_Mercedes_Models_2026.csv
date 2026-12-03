@@ -1,0 +1,9 @@
+Model_ID,Model_Name,Segment,Body_Type,Powertrain,Base_Price_Lakhs,Horsepower_BHP,Efficiency,Model_Rating
+MB01,E-Class LWB,Core Luxury,Sedan,Mild-Hybrid (Petrol/Diesel),89.25,375,15.0 kmpl,4.7
+MB02,GLC,Core Luxury,SUV,Mild-Hybrid (Petrol/Diesel),77.5,255,14.7 kmpl,4.6
+MB03,C-Class,Core Luxury,Sedan,Mild-Hybrid (Petrol/Diesel),64.1,255,16.9 kmpl,4.4
+MB04,GLA,Entry Luxury,SUV,Petrol / Diesel,53.4,188,18.9 kmpl,4.4
+MB05,GLE,Top-End Luxury,SUV,Mild-Hybrid (Petrol/Diesel),108.5,375,14.0 kmpl,4.5
+MB06,CLA Electric,Electric (EQ),Sedan,Electric (85.5 kWh),60.25,268,650 km/charge,4.5
+MB07,GLC Electric,Electric (EQ),SUV,Electric (94.0 kWh),78.5,483,610 km/charge,4.6
+MB08,S-Class & Maybach,Top-End Luxury,Flagship Sedan,Plug-in Hybrid / V8,275.0,429,12.5 kmpl,4.9
